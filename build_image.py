@@ -401,6 +401,78 @@ SCENES.update({
     "customs": sc_customs, "robot": sc_robot,
 })
 
+def sc_vote(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(20, 24, 44))
+    bx, by = x + w * 0.30, y + h * 0.42
+    d.rectangle([bx, by, bx + w * 0.40, by + h * 0.46], fill=(52, 58, 92))
+    d.rectangle([bx + 6, by + 5, bx + w * 0.40 - 6, by + 9], fill=(10, 12, 22))
+    px, py = x + w * 0.44, y + h * 0.08
+    d.polygon([(px, py), (px + w * 0.12, py + 3), (px + w * 0.11, by + 4), (px + 2, by + 2)], fill=(238, 234, 222))
+    d.line([px + 3, py + h * 0.14, px + 6, py + h * 0.19], fill=(60, 160, 90), width=2)
+    d.line([px + 6, py + h * 0.19, px + w * 0.09, py + h * 0.07], fill=(60, 160, 90), width=2)
+    for i, col in enumerate([(240, 120, 90), (90, 160, 240)]):
+        hx = x + w * (0.10 + i * 0.68)
+        d.ellipse([hx - 4, y + h * 0.30, hx + 4, y + h * 0.30 + 8], fill=(232, 200, 170))
+        d.rectangle([hx - 5, y + h * 0.30 + 8, hx + 5, y + h * 0.88], fill=col)
+
+def sc_aid(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(26, 28, 38))
+    d.rectangle([x, y + h * 0.80, x + w, y + h], fill=(52, 46, 36))
+    tx, ty = x + w * 0.10, y + h * 0.30
+    d.polygon([(tx, ty + h * 0.34), (tx + w * 0.20, ty), (tx + w * 0.40, ty + h * 0.34)], fill=(228, 226, 218))
+    d.polygon([(tx + w * 0.15, ty + h * 0.34), (tx + w * 0.20, ty + h * 0.12), (tx + w * 0.25, ty + h * 0.34)], fill=(40, 42, 52))
+    cx, cy = tx + w * 0.20, ty + h * 0.13
+    d.rectangle([cx - 2, cy - 5, cx + 2, cy + 5], fill=RED)
+    d.rectangle([cx - 5, cy - 2, cx + 5, cy + 2], fill=RED)
+    gx, gy = x + w * 0.62, y + h * 0.52
+    d.rectangle([gx, gy, gx + w * 0.26, gy + h * 0.24], fill=(210, 208, 200))
+    d.rectangle([gx + w * 0.26, gy + h * 0.05, gx + w * 0.33, gy + h * 0.24], fill=(190, 188, 178))
+    d.rectangle([gx + w * 0.275, gy + h * 0.09, gx + w * 0.315, gy + h * 0.16], fill=(70, 110, 150))
+    d.ellipse([gx + w * 0.04, gy + h * 0.22, gx + w * 0.04 + 8, gy + h * 0.22 + 8], fill=(18, 18, 22))
+    d.ellipse([gx + w * 0.20, gy + h * 0.22, gx + w * 0.20 + 8, gy + h * 0.22 + 8], fill=(18, 18, 22))
+    rx, ry = gx + w * 0.13, gy + h * 0.12
+    d.rectangle([rx - 2, ry - 4, rx + 2, ry + 4], fill=RED)
+    d.rectangle([rx - 4, ry - 2, rx + 4, ry + 2], fill=RED)
+
+def sc_drone(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(10, 13, 28))
+    for sx, sy in [(0.06, 0.16), (0.3, 0.5), (0.55, 0.1), (0.88, 0.42), (0.72, 0.66)]:
+        d.ellipse([x + w * sx, y + h * sy, x + w * sx + 2, y + h * sy + 2], fill=(225, 228, 245))
+    d.line([x, y + h * 0.86, x + w, y + h * 0.86], fill=(70, 76, 100), width=1)
+    for i in range(6):
+        lx = x + 8 + i * (w - 16) / 5
+        d.ellipse([lx - 2, y + h * 0.82, lx + 2, y + h * 0.82 + 4], fill=AMBER)
+    for cx, cy, s in [(0.30, 0.34, 1.0), (0.58, 0.22, 0.75), (0.78, 0.44, 0.6)]:
+        qx, qy = x + w * cx, y + h * cy
+        r = 7 * s
+        d.rectangle([qx - 3 * s, qy - 2 * s, qx + 3 * s, qy + 2 * s], fill=(190, 196, 215))
+        for dx, dy in [(-r, -r * 0.7), (r, -r * 0.7), (-r, r * 0.7), (r, r * 0.7)]:
+            d.line([qx, qy, qx + dx, qy + dy], fill=(150, 156, 180), width=1)
+            d.ellipse([qx + dx - 2.5 * s, qy + dy - 1.5 * s, qx + dx + 2.5 * s, qy + dy + 1.5 * s], outline=(190, 196, 215))
+        d.ellipse([qx - 1.5, qy + 2 * s, qx + 1.5, qy + 2 * s + 3], fill=RED)
+
+def sc_bank(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], fill=(22, 24, 40))
+    bx, bw = x + w * 0.16, w * 0.56
+    d.polygon([(bx - 6, y + h * 0.30), (bx + bw + 6, y + h * 0.30), (bx + bw / 2, y + h * 0.08)], fill=(120, 110, 84))
+    d.rectangle([bx, y + h * 0.32, bx + bw, y + h * 0.38], fill=(104, 96, 74))
+    for i in range(4):
+        cx = bx + 6 + i * (bw - 12) / 3
+        d.rectangle([cx, y + h * 0.40, cx + 5, y + h * 0.78], fill=(150, 140, 112))
+    d.rectangle([bx - 3, y + h * 0.78, bx + bw + 3, y + h * 0.84], fill=(104, 96, 74))
+    d.line([bx + bw * 0.30, y + h * 0.34, bx + bw * 0.38, y + h * 0.52], fill=(16, 18, 28), width=2)
+    d.line([bx + bw * 0.38, y + h * 0.52, bx + bw * 0.33, y + h * 0.66], fill=(16, 18, 28), width=2)
+    d.line([bx + bw * 0.33, y + h * 0.66, bx + bw * 0.42, y + h * 0.80], fill=(16, 18, 28), width=2)
+    sx, sy = x + w * 0.80, y + h * 0.36
+    d.line([sx, sy - 8, sx, sy], fill=(180, 180, 190), width=1)
+    d.rectangle([sx - 11, sy, sx + 11, sy + 12], fill=(196, 60, 50))
+    d.line([sx - 7, sy + 3, sx + 7, sy + 9], fill=(240, 235, 225), width=2)
+    d.line([sx + 7, sy + 3, sx - 7, sy + 9], fill=(240, 235, 225), width=2)
+
+SCENES.update({
+    "vote": sc_vote, "aid": sc_aid, "drone": sc_drone, "bank": sc_bank,
+})
+
 # ---------------- world map (dotted, equirectangular) ----------------
 
 LAND = [
@@ -496,64 +568,64 @@ def render():
 
     # hero
     hy = 196
-    d.rectangle([M, hy, R, hy + 258], fill=CARD2, outline=AMBER)
+    d.rectangle([M, hy, R, hy + 240], fill=CARD2, outline=AMBER)
     hero = data.HERO
-    draw_scene(img, hero["scene"], M + 8, hy + 8, 654, 60)
-    num_badge(d, M + 8, hy + 74, hero["n"])
-    cw = chip(d, M + 30, hy + 76, hero["chip"])
-    d.text((M + 38 + cw, hy + 77), hero["kicker"], font=SB(8), fill=MUTED)
-    draw_text(d, M + 8, hy + 92, hero["headline"], SB(19), 654, 23, max_lines=2)
-    fy = hy + 140
+    draw_scene(img, hero["scene"], M + 8, hy + 6, 654, 50)
+    num_badge(d, M + 8, hy + 60, hero["n"])
+    cw = chip(d, M + 30, hy + 62, hero["chip"])
+    d.text((M + 38 + cw, hy + 63), hero["kicker"], font=SB(8), fill=MUTED)
+    draw_text(d, M + 8, hy + 76, hero["headline"], SB(19), 654, 22, max_lines=2)
+    fy = hy + 122
     for f in hero["facts"]:
-        fy = draw_rich(d, M + 8, fy, "· " + f, S(10), SB(10), 654, 14)
-    d.text((M + 8, hy + 184), hero["viz_title"], font=SB(7), fill=AMBER)
-    d.text((M + 330, hy + 184), hero["foot"], font=S(7), fill=MUTED)
-    by = hy + 195
+        fy = draw_rich(d, M + 8, fy, "· " + f, S(10), SB(10), 654, 13)
+    d.text((M + 8, hy + 166), hero["viz_title"], font=SB(7), fill=AMBER)
+    d.text((M + 330, hy + 166), hero["foot"], font=S(7), fill=MUTED)
+    by = hy + 176
     barx = M + 62
     barw = 400
-    d.line([barx + barw * 176 / 350, by - 3, barx + barw * 176 / 350, by + 41], fill=AMBER, width=1)
+    d.line([barx + barw * 176 / 350, by - 3, barx + barw * 176 / 350, by + 37], fill=AMBER, width=1)
     for name, seats, pct in hero["viz"]:
         d.text((M + 8, by), name, font=SB(9), fill=TEXT)
         d.rectangle([barx, by + 1, barx + barw, by + 8], fill=(40, 44, 70))
         d.rectangle([barx, by + 1, barx + barw * seats / 350, by + 8], fill=PARTY[name])
         d.text((barx + barw + 8, by), f"{seats} seats · {pct}", font=S(9), fill=TEXT)
-        by += 11
+        by += 10
     # map panel
     mx = M + 676
-    d.text((mx, hy + 8), "WHERE IT HAPPENED", font=SB(11), fill=AMBER)
-    draw_map(d, mx, hy + 26, 318, 118)
-    ly = hy + 152
+    d.text((mx, hy + 6), "WHERE IT HAPPENED", font=SB(11), fill=AMBER)
+    draw_map(d, mx, hy + 22, 318, 100)
+    ly = hy + 128
     for idx, (n, place, _lon, _lat) in enumerate(data.PINS):
-        col = idx // 8
-        row = idx % 8
-        lx = mx + col * 160
-        d.text((lx, ly + row * 13), f"{n}", font=SB(8), fill=AMBER)
-        d.text((lx + 16, ly + row * 13), place, font=S(8), fill=TEXT)
-    d.rectangle([M + 8, hy + 240, M + 662, hy + 256], fill=BG2)
-    d.text((M + 14, hy + 244), hero["caption"], font=FI(9), fill=TEXT)
+        col = idx // 7
+        row = idx % 7
+        lx = mx + col * 106
+        d.text((lx, ly + row * 12), f"{n}", font=SB(8), fill=AMBER)
+        d.text((lx + 14, ly + row * 12), place, font=S(8), fill=TEXT)
+    d.rectangle([M + 8, hy + 222, M + 662, hy + 236], fill=BG2)
+    d.text((M + 14, hy + 225), hero["caption"], font=FI(9), fill=TEXT)
 
-    # panels grid
-    py0 = 458
+    # panels grid — 5 columns x 4 rows; cards shrink by layout so all 20
+    # panels stay illustrated scenes (the tier below the hero)
+    py0 = 442
     for idx, p in enumerate(data.PANELS):
         col, row = idx % 5, idx // 5
         px = M + col * 200
-        py = py0 + row * 125
-        d.rectangle([px, py, px + 194, py + 120], fill=CARD, outline=HAIR)
-        draw_scene(img, p["scene"], px + 5, py + 5, 184, 26)
-        num_badge(d, px + 5, py + 35, p["n"], r=7)
-        chip(d, px + 24, py + 37, p["chip"])
-        d.text((px + 5, py + 52), p["kicker"], font=SB(6), fill=MUTED)
-        draw_text(d, px + 5, py + 62, p["headline"], SB(10), 184, 12, max_lines=2)
+        py = py0 + row * 99
+        d.rectangle([px, py, px + 194, py + 95], fill=CARD, outline=HAIR)
+        draw_scene(img, p["scene"], px + 5, py + 3, 184, 18)
+        num_badge(d, px + 5, py + 23, p["n"], r=7)
+        chip(d, px + 24, py + 25, p["chip"])
+        d.text((px + 5, py + 40), p["kicker"], font=SB(6), fill=MUTED)
+        draw_text(d, px + 5, py + 49, p["headline"], SB(10), 184, 11, max_lines=2)
         facts = " ".join(p["facts"])
-        draw_rich(d, px + 5, py + 86, facts, S(7), SB(7), 184, 8.5, max_lines=3)
-        d.text((px + 5, py + 112), p["foot"], font=S(6), fill=MUTED)
+        draw_rich(d, px + 5, py + 72, facts, S(7), SB(7), 184, 7.5, max_lines=3)
 
     # also on
-    ay = 837
+    ay = 842
     d.text((M, ay), "ALSO ON SUNDAY 29 NOVEMBER", font=SB(11), fill=AMBER)
     d.line([M + tw(SB(11), "ALSO ON SUNDAY 29 NOVEMBER") + 8, ay + 6, R, ay + 6], fill=HAIR)
     cols = [data.ALSO_ON[i::3] for i in range(3)]
-    starts = [17, 18, 19]
+    starts = [22, 23, 24]
     for ci, items in enumerate(cols):
         cx = M + ci * 337
         cy = ay + 16
