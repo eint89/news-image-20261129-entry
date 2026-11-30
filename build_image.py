@@ -541,7 +541,7 @@ def render():
 
     # masthead
     d.text((M, 10), "THE WORLD IN ONE DAY — NIGHT EDITION", font=SB(15), fill=AMBER)
-    rt = "SUN 29 NOV 2026 · UTC"
+    rt = "MON 30 NOV 2026 · UTC"
     d.text((R - tw(S(9), rt), 13), rt, font=S(9), fill=MUTED)
     d.line([M, 32, R, 32], fill=AMBER, width=2)
     d.text((M, 38), data.DATE_LINE, font=FB(40), fill=TEXT)
@@ -622,8 +622,8 @@ def render():
 
     # also on
     ay = 842
-    d.text((M, ay), "ALSO ON SUNDAY 29 NOVEMBER", font=SB(11), fill=AMBER)
-    d.line([M + tw(SB(11), "ALSO ON SUNDAY 29 NOVEMBER") + 8, ay + 6, R, ay + 6], fill=HAIR)
+    d.text((M, ay), "ALSO ON MONDAY 30 NOVEMBER", font=SB(11), fill=AMBER)
+    d.line([M + tw(SB(11), "ALSO ON MONDAY 30 NOVEMBER") + 8, ay + 6, R, ay + 6], fill=HAIR)
     cols = [data.ALSO_ON[i::3] for i in range(3)]
     starts = [22, 23, 24]
     for ci, items in enumerate(cols):

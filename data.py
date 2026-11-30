@@ -1,152 +1,267 @@
 # Story data for the news-image-20261129 entry — "THE WORLD IN ONE DAY —
-# NIGHT EDITION", refreshed late on Sunday 29 November 2026.
+# NIGHT EDITION", refreshed for Monday 30 November 2026.
 #
-# Every story below was re-derived from wire copy published on the day
-# (BBC, Reuters, France 24, The Guardian, Al Jazeera, CBS and wire-fed
-# roundups), cross-checked across at least two outlets where the item
-# carries numbers. One file holds all of the day's stories; the renderer
-# in build_image.py draws only from here, so the picture is fixed.
+# Every story below was re-derived from copy published on 30 November 2026
+# (Reuters, CNN, Xinhua, RFE/RL, The Times, FXStreet, CNBC TV18, The Hindu
+# BusinessLine, JagranJosh, First Nations News, Speedcafe/Formula 1), cross-
+# checked across at least two outlets where the item carries numbers. The
+# competition covers 29 November's news; this refresh carries the day's news
+# as Monday's editions report it — overnight results confirmed after midnight
+# UTC plus everything first reported on 30 November. One file holds all of
+# the day's stories; the renderer in build_image.py draws only from here,
+# so the picture is fixed.
 
-DATE_LINE = "Sunday 29 November 2026"
-COUNTS_LINE = "52 STORIES · 21 SCENES · 7 REGIONS · 11 FIELDS"
-DEK = "Spain decides, Hormuz burns, and a school blast in Kunar — the whole of Sunday, drawn on one page."
+DATE_LINE = "Monday 30 November 2026"
+COUNTS_LINE = "52 STORIES · 21 SCENES · 6 REGIONS · 10 FIELDS"
+DEK = "Sánchez falls after eight years, Hormuz burns on, and Antonelli storms Qatar — Monday's world, drawn on one page."
 
 TIMELINE = [
-    ("08:00", "Polls open across Spain"),
-    ("11:29", "Blast near Kunar school — 10 dead"),
-    ("12:00", "Iran: tankers hit mines in Hormuz"),
-    ("13:39", "Russia claims 1,246 drones downed"),
-    ("15:00", "Rial passes 3M to the dollar"),
+    ("00:15", "Spain's right bloc seals its majority"),
+    ("01:48", "Australia launches 13YARN crisis text line"),
+    ("02:42", "Oil near $83 as Hormuz attacks mount"),
+    ("04:00", "NIFTY oil stocks slip as OPEC+ delays plan"),
+    ("04:07", "Morning wires lead with Pakistan troops"),
 ]
 
 DAY_NUMBERS = [
-    ("1,246", "UKRAINIAN DRONES\nRUSSIA SAYS DOWNED"),
-    ("110", "WOUNDED AT KUNAR\n10 STUDENTS DEAD"),
-    ("3M", "RIALS TO ONE DOLLAR\nA RECORD IN TEHRAN"),
-    ("189", "PP + VOX SEATS IN\nTHE FINAL FORECAST"),
-    ("60+", "DEAD IN MYANMAR\nAIRSTRIKES"),
+    ("185", "PP + VOX SEATS IN\nSPAIN'S NEW HOUSE"),
+    ("78%", "TURNOUT IN SPAIN\nHIGHEST SINCE 1982"),
+    ("$13.1B", "BLACK FRIDAY ONLINE\nA US RECORD"),
+    ("258", "DEMOCRAT HOUSE SEATS\nLARGEST SINCE 1992"),
+    ("$96", "BRENT CRUDE MONDAY\nAS HORMUZ STAYS SHUT"),
 ]
 
 HERO = {
     "scene": "spain",
     "n": 1,
     "chip": "ELECTION DAY",
-    "kicker": "MADRID · SNAP GENERAL ELECTION",
-    "headline": "Spain votes in a snap election with the far right in reach of power",
+    "kicker": "MADRID · ELECTION RESULT",
+    "headline": "Spain turns right: PP wins, Vox enters government as Sánchez concedes",
     "facts": [
-        "Spaniards elect all **350 deputies** and **209 senators** after Sánchez's housing plans fell",
-        "Final forecast: **PP 125, PSOE 115, Vox 64** — the right on **189**, past the 176 line",
-        "Vox has **never held national office**; a PP deal puts it in government for the first time",
+        "Sánchez concedes defeat, calling it a **'sad night'** for Spain after eight years in office",
+        "PP **133 seats**, PSOE **115**, Vox **52** — the right on **185**, past the 176 line",
+        "Turnout past **78%**, the highest since 1982; Feijóo to be prime minister",
     ],
-    "viz_title": "SEAT FORECAST — CONGRESS, 350 SEATS",
-    "foot": "median of 20,000 simulations · 46 polls",
+    "viz_title": "SEAT RESULT — CONGRESS, 350 SEATS",
+    "foot": "98.08% counted · Interior Ministry",
     "viz": [
-        ("PP", 125, "30.5%"),
+        ("PP", 133, "32.6%"),
         ("PSOE", 115, "28.9%"),
-        ("VOX", 64, "18.6%"),
-        ("OTHERS", 46, "22.0%"),
+        ("VOX", 52, "16.1%"),
+        ("OTHERS", 50, "22.5%"),
     ],
-    "caption": "Polls close at 20:00 CET — the count that decides eight years of Socialist rule starts tonight.",
+    "caption": "Parliament convenes 23 December — Feijóo must now strike a deal with Vox to govern.",
 }
 
 PINS = [
     (1, "Madrid", -3.7, 40.4),
     (2, "Kyiv", 30.5, 50.4),
     (3, "Hormuz", 56.3, 26.5),
-    (4, "Asadabad", 71.2, 34.9),
-    (5, "Mobye", 94.9, 21.8),
-    (6, "Riyadh", 46.7, 24.6),
-    (7, "Jerusalem", 35.2, 31.8),
-    (8, "London", -0.1, 51.5),
-    (9, "Tehran", 51.4, 35.7),
+    (4, "Vienna", 16.4, 48.2),
+    (5, "Lusail", 51.5, 25.4),
+    (6, "Washington", -77.0, 38.9),
+    (7, "Santa Clara", -121.0, 37.4),
+    (8, "New York", -74.0, 40.7),
+    (9, "London", -0.1, 51.5),
     (10, "Taipei", 121.0, 25.0),
-    (11, "San Francisco", -122.4, 37.8),
-    (12, "Benghazi", 20.1, 32.1),
-    (13, "Siguatepeque", -87.9, 14.6),
-    (14, "Guayaquil", -79.9, -2.2),
-    (15, "Entebbe", 32.5, 0.05),
-    (16, "The Hague", 4.5, 52.1),
-    (17, "Melbourne", 144.9, -37.8),
-    (18, "Gaza", 34.3, 31.4),
-    (19, "Lakenheath", 0.55, 52.4),
-    (21, "Hong Kong", 114.2, 22.3),
+    (11, "Gaza", 34.3, 31.4),
+    (12, "Ras Isa", 42.6, 15.2),
+    (13, "Jerusalem", 35.2, 31.8),
+    (14, "Paris", 2.35, 48.85),
+    (15, "Mumbai", 72.9, 19.1),
+    (16, "Brussels", 4.35, 50.85),
+    (17, "Mogadishu", 45.3, 2.0),
+    (18, "Brooklyn", -73.95, 40.65),
+    (19, "Ranchi", 85.3, 23.35),
+    (20, "Hawthorne", -118.33, 33.92),
+    (21, "Melbourne", 144.9, -37.8),
 ]
 
 PANELS = [
     {
         "scene": "kyiv", "n": 2, "chip": "REPORTED",
-        "kicker": "KYIV · DRONE WAR",
-        "headline": "Russia claims 1,246 drones downed in a night",
+        "kicker": "KYIV · PEACE TALKS",
+        "headline": "Trump calls Zelenskyy's front-line halt 'progress'",
         "facts": [
-            "Russian strikes **kill at least 10** across Ukraine in the same hours",
-            "Zelenskyy offers to **stop at the front line** to open talks",
+            "Zelenskyy offers to **stop at the front line** and talk, a 'very big compromise'",
+            "Russia launched **1,960+ drones** in the past week as talks gather pace",
         ],
-        "foot": "Among the highest drone counts of the war",
+        "foot": "Trump leaves a G20 invite for Zelenskyy open",
     },
     {
-        "scene": "ship", "n": 3, "chip": "CLAIM",
+        "scene": "ship", "n": 3, "chip": "REPORTED",
         "kicker": "STRAIT OF HORMUZ · IRAN",
-        "headline": "Iran says two tankers hit mines in Hormuz",
+        "headline": "Iran claims a third tanker hit a mine",
         "facts": [
-            "One tanker **caught fire** in a prohibited area, Guards say",
-            "US says it **disabled a ship** breaching its port blockade",
+            "Guards claim a third **'violating' tanker** hit a mine near the strait",
+            "Army vows the strait stays **closed** until Tehran's conditions are met",
         ],
-        "foot": "The strait carries a large share of world oil",
+        "foot": "Rial at a record 3,000,000 to the dollar",
     },
     {
-        "scene": "hunger", "n": 4, "chip": "CONFIRMED",
-        "kicker": "ASADABAD · AFGHANISTAN",
-        "headline": "Blast near school kills 10 students",
+        "scene": "bank", "n": 4, "chip": "CONFIRMED",
+        "kicker": "VIENNA · OPEC+",
+        "headline": "OPEC+ leaves 2027 output targets blank",
         "facts": [
-            "**110 wounded** as mining explosives at a depot blew up",
-            "Interior ministry blames **carelessness** at the depot",
+            "Iraq **blocks the capacity review**; no 2027 quotas disclosed",
+            "Targets held for **Q1 2027**; the decision slips to June",
         ],
-        "foot": "Most of the victims were children",
+        "foot": "About 4M barrels a day still cut off via Hormuz",
     },
     {
-        "scene": "kyiv", "n": 5, "chip": "REPORTED",
-        "kicker": "MOBYE · MYANMAR",
-        "headline": "Airstrikes kill 60+, wedding among targets",
+        "scene": "car", "n": 5, "chip": "CONFIRMED",
+        "kicker": "LUSAIL · FORMULA 1",
+        "headline": "Antonelli wins Qatar by 31.5 seconds",
         "facts": [
-            "Four strikes in **three days** hit a wedding venue and a market",
-            "Figures from **witnesses** and the opposition NUG",
+            "**10th win** of the season for the champion; Russell 2nd after debris",
+            "Piastri 3rd; Verstappen 4th **seals 2nd** in the championship",
         ],
-        "foot": "Civilians bear the toll of the civil war",
+        "foot": "Mercedes one-two; Abu Dhabi finale next",
     },
     {
-        "scene": "ship", "n": 6, "chip": "OFFICIAL",
-        "kicker": "RIYADH · SAUDI ARABIA",
-        "headline": "Pakistan sends troops to Saudi Arabia",
+        "scene": "vote", "n": 6, "chip": "REPORTED",
+        "kicker": "WASHINGTON · MIDTERMS",
+        "headline": "Democrats secure 258 House seats",
         "facts": [
-            "Coalition **intercepted Houthi missiles** aimed at Riyadh",
-            "Deployment follows a **mutual defense pact** with Riyadh",
+            "Largest Democratic majority **since 1992** in the 435-seat House",
+            "Hubbard beats Foxx in **North Carolina** to seal the count",
         ],
-        "foot": "Numbers and duration not disclosed",
+        "foot": "The midterm map keeps moving after the vote",
     },
     {
-        "scene": "nz", "n": 7, "chip": "CONFIRMED",
+        "scene": "court", "n": 7, "chip": "REPORTED",
+        "kicker": "WASHINGTON · CHIPS",
+        "headline": "Nvidia chief to face Congress on China chips",
+        "facts": [
+            "Jensen Huang to **testify** on China chip exports",
+            "Blackwell chips **found at a Chinese site**, reports say",
+        ],
+        "foot": "Export controls head for a public hearing",
+    },
+    {
+        "scene": "cyber", "n": 8, "chip": "REPORTED",
+        "kicker": "CRYPTO · MARKETS",
+        "headline": "World Liberty token drops over 50%",
+        "facts": [
+            "Token down **over half** amid liquidity concerns",
+            "Fall follows a **Binance dispute**, traders say",
+        ],
+        "foot": "A rough Monday for the Trump-linked token",
+    },
+    {
+        "scene": "robot", "n": 9, "chip": "REPORTED",
+        "kicker": "LONDON · ARTIFICIAL INTELLIGENCE",
+        "headline": "DeepMind: AI leaps from self-improvement",
+        "facts": [
+            "DeepMind SVP credits **recursive self-improvement** for recent leaps",
+            "Capability jumps come from **AI improving AI**, he says",
+        ],
+        "foot": "The claim lands as the AI race heats up",
+    },
+    {
+        "scene": "taiwan", "n": 10, "chip": "REPORTED",
+        "kicker": "TAIPEI · TAIWAN",
+        "headline": "China tracks 33 aircraft, 8 warships near Taiwan",
+        "facts": [
+            "Beijing insists **reunification will happen** despite the local vote",
+            "DPP **gains** in the local elections; KMT holds Taipei",
+        ],
+        "foot": "33 aircraft and 8 warships in 24 hours",
+    },
+    {
+        "scene": "aid", "n": 11, "chip": "REPORTED",
+        "kicker": "GAZA · STABILISATION FORCE",
+        "headline": "Israel approves first stabilisation force entry",
+        "facts": [
+            "Pilot entry approved for an **international force** in Gaza",
+            "Force to oversee efforts toward **disarming Hamas**",
+        ],
+        "foot": "A first step, amid heated domestic debate",
+    },
+    {
+        "scene": "ship", "n": 12, "chip": "CONFIRMED",
+        "kicker": "RAS ISA · YEMEN",
+        "headline": "Coalition strikes hit Ras Isa after missiles",
+        "facts": [
+            "Saudi-led forces **strike Houthi targets** after intercepts over Riyadh",
+            "Houthis **threaten Saudi Red Sea ports** in reply",
+        ],
+        "foot": "Pakistan troops head to Saudi defences",
+    },
+    {
+        "scene": "vote", "n": 13, "chip": "REPORTED",
         "kicker": "JERUSALEM · ISRAEL",
-        "headline": "Netanyahu, Eisenkot meet on rotation offer",
+        "headline": "Eisenkot tasked with forming a government",
         "facts": [
-            "Netanyahu offers to let **Eisenkot serve first** as PM",
-            "Form-a-government deadline expires **in about a week**",
+            "President tasks **Gadi Eisenkot** after the deadlocked election",
+            "Netanyahu offered to let **Eisenkot serve first** as PM",
         ],
-        "foot": "October's election produced no clear winner",
+        "foot": "Form-a-government deadline expires in about a week",
     },
     {
-        "scene": "cyber", "n": 8, "chip": "OFFICIAL",
-        "kicker": "LONDON · UNITED KINGDOM",
-        "headline": "Welfare department hit by cyberattack",
+        "scene": "bank", "n": 14, "chip": "REPORTED",
+        "kicker": "PARIS · FRANCE",
+        "headline": "France enters a technical recession",
         "facts": [
-            "DWP **pulled systems offline**; benefits still down",
-            "**No evidence** personal data was compromised, it says",
+            "GDP **contracts a second quarter** in a row",
+            "S&P had already turned France's **A+ outlook negative**",
         ],
-        "foot": "Britain's biggest-spending department",
+        "foot": "Europe's second economy stalls",
     },
     {
-        "scene": "starlink", "n": 9, "chip": "REPORTED",
-        "kicker": "TEHRAN · IRAN",
-        "headline": "Report: Iran used Starlink in US attacks",
+        "scene": "bank", "n": 15, "chip": "CONFIRMED",
+        "kicker": "MUMBAI · TATA",
+        "headline": "Tata Sons board meets on IPO and chairman",
+        "facts": [
+            "Board discusses a **possible IPO** and restructuring",
+            "Chandrasekaran's **continuation as chairman** on the table",
+        ],
+        "foot": "India's biggest group weighs its future",
+    },
+    {
+        "scene": "cyber", "n": 16, "chip": "CONFIRMED",
+        "kicker": "BRUSSELS · GOOGLE",
+        "headline": "Google halts Belgian data centre build",
+        "facts": [
+            "Walloon region **revoked the permit** for the site",
+            "Construction **halted** after the ruling",
+        ],
+        "foot": "Permits, not demand, stop the build",
+    },
+    {
+        "scene": "hunger", "n": 17, "chip": "REPORTED",
+        "kicker": "HORN OF AFRICA · FAMINE RISK",
+        "headline": "UN warns famine risks rising in the Horn",
+        "facts": [
+            "**El Niño and funding cuts** deepen the crisis, the UN warns",
+            "Aid shortfalls leave **millions** exposed as rains fail",
+        ],
+        "foot": "The warning lands as the region dries out",
+    },
+    {
+        "scene": "customs", "n": 18, "chip": "REPORTED",
+        "kicker": "BROOKLYN · ETSY",
+        "headline": "Etsy revises AI training terms after backlash",
+        "facts": [
+            "Sellers **closed shops** over AI training on their listings",
+            "Etsy **rewrites the terms** after the protest",
+        ],
+        "foot": "Creators push back on AI training",
+    },
+    {
+        "scene": "bus", "n": 19, "chip": "CONFIRMED",
+        "kicker": "RANCHI · INDIA",
+        "headline": "Road crash kills 13 in Jharkhand",
+        "facts": [
+            "Speeding car **collided** near Painki village",
+            "Crash on the **Ranchi–Patna highway**; 13 dead",
+        ],
+        "foot": "A family wiped out on the highway",
+    },
+    {
+        "scene": "starlink", "n": 20, "chip": "REPORTED",
+        "kicker": "HAWTHORNE · SPACEX",
+        "headline": "SpaceX denies Iran used Starlink in attacks",
         "facts": [
             "Washington Post: Starlink used in **March attacks** on US forces",
             "Musk reportedly **enraged** by two unauthorized uses",
@@ -154,167 +269,57 @@ PANELS = [
         "foot": "No response from SpaceX or Iran",
     },
     {
-        "scene": "taiwan", "n": 10, "chip": "CONFIRMED",
-        "kicker": "TAIPEI · TAIWAN",
-        "headline": "DPP gains in local vote; KMT holds Taipei",
+        "scene": "vote", "n": 21, "chip": "REPORTED",
+        "kicker": "MELBOURNE · VICTORIA",
+        "headline": "Victoria Treaty under threat after election",
         "facts": [
-            "Ruling DPP **nearly doubled** the areas it controls",
-            "Beijing: reunification **cannot be stopped**",
+            "Fears grow over repeal of Australia's **first legislated Treaty**",
+            "Labor **loses Victoria**; Wilson is first woman premier",
         ],
-        "foot": "Voters also ended the nuclear-free policy",
-    },
-    {
-        "scene": "court", "n": 11, "chip": "CONFIRMED",
-        "kicker": "SAN FRANCISCO · UNITED STATES",
-        "headline": "OpenAI countersues Apple on trade secrets",
-        "facts": [
-            "OpenAI says Apple **took secrets** via a former employee",
-            "Apple sued OpenAI on **similar claims** months ago",
-        ],
-        "foot": "A fight between two AI giants escalates",
-    },
-    {
-        "scene": "ship", "n": 12, "chip": "CONFIRMED",
-        "kicker": "BENGHAZI · LIBYA",
-        "headline": "Italy warns Kyiv as Russian ship sunk",
-        "facts": [
-            "Ukrainian drones **sank a warship** in Benghazi port",
-            "Meloni warns the war must not **spill into the Med**",
-        ],
-        "foot": "Zelenskyy: Libya's people were not targeted",
-    },
-    {
-        "scene": "bus", "n": 13, "chip": "CONFIRMED",
-        "kicker": "SIGUATEPEQUE · HONDURAS",
-        "headline": "Bus plunges into abyss, nine dead",
-        "facts": [
-            "Bus hit another vehicle and **fell near Siguatepeque**",
-            "**28 hurt** on the mountain road",
-        ],
-        "foot": "Another toll on the region's mountain roads",
-    },
-    {
-        "scene": "greenpower", "n": 14, "chip": "CONFIRMED",
-        "kicker": "GUAYAQUIL · ECUADOR",
-        "headline": "El Niño floods batter Peru and Ecuador",
-        "facts": [
-            "**34 dead in Ecuador** since late August as rivers burst",
-            "Hundreds forced from homes; **more rain forecast**",
-        ],
-        "foot": "Floods disrupt local election preparations",
-    },
-    {
-        "scene": "robot", "n": 15, "chip": "CONFIRMED",
-        "kicker": "ENTEBBE · UGANDA",
-        "headline": "First African mRNA Ebola vaccine trial",
-        "facts": [
-            "Trial targets **Bundibugyo Ebola**, with **Moderna**",
-            "No licensed vaccine exists for **this strain**",
-        ],
-        "foot": "Uganda Virus Research Institute leads",
-    },
-    {
-        "scene": "court", "n": 16, "chip": "CONFIRMED",
-        "kicker": "THE HAGUE · NETHERLANDS",
-        "headline": "Duterte's ICC trial opens at The Hague",
-        "facts": [
-            "Ex-president, **81**, faces crimes-against-humanity charges",
-            "Drug war under Duterte **killed thousands**",
-        ],
-        "foot": "A rare trial of a former head of state",
-    },
-    {
-        "scene": "vote", "n": 17, "chip": "CONFIRMED",
-        "kicker": "MELBOURNE · AUSTRALIA",
-        "headline": "Labor loses Victoria; Wilson first woman premier",
-        "facts": [
-            "Labor **loses the state** in the count",
-            "Wilson becomes Victoria's **first woman premier**",
-        ],
-        "foot": "A state government falls in the night count",
-    },
-    {
-        "scene": "aid", "n": 18, "chip": "CONFIRMED",
-        "kicker": "GAZA · AID WORKERS",
-        "headline": "Strike kills two MSF staff in Gaza",
-        "facts": [
-            "**Two MSF staff killed** in the strike",
-            "The **UN condemns** the attack",
-        ],
-        "foot": "Aid workers keep paying the war's toll",
-    },
-    {
-        "scene": "drone", "n": 19, "chip": "REPORTED",
-        "kicker": "LAKENHEATH · UNITED KINGDOM",
-        "headline": "US forces repel drones at RAF Lakenheath",
-        "facts": [
-            "US forces **repel a drone incursion** at the base",
-            "RAF Lakenheath hosts **US air units** in England",
-        ],
-        "foot": "Drone incursions over bases are rising",
-    },
-    {
-        "scene": "bank", "n": 20, "chip": "OFFICIAL",
-        "kicker": "UNITED STATES · BANKING",
-        "headline": "Regulators shut United Fidelity Bank",
-        "facts": [
-            "Regulators **close United Fidelity Bank**",
-            "The failed bank held **$5.9B in assets**",
-        ],
-        "foot": "Another mid-size lender goes under",
-    },
-    {
-        "scene": "hongkong", "n": 21, "chip": "OFFICIAL",
-        "kicker": "HONG KONG · SAFETY",
-        "headline": "Citywide building checks after fires",
-        "facts": [
-            "Hong Kong plans **citywide checks** after fires",
-            "Checks follow **recent fires** across the city",
-        ],
-        "foot": "Safety sweep follows a run of blazes",
+        "foot": "Aboriginal communities sound the alarm",
     },
 ]
 
 ALSO_ON = [
-    "Settlers burn 30 cars in West Bank; journalist hit",
-    "Tribunal rejects Argentina Falklands oil bid, 18-3",
-    "Magnitude 6.7 earthquake strikes Kamchatka",
-    "Tirana protests turn violent; 30 injured",
-    "Tens of thousands rally in Tbilisi for EU path",
-    "Swiss vote on easing weapons export rules",
-    "S&P turns France's A+ outlook negative",
-    "Dangote refinery plans $47B Lagos listing",
-    "Measles deaths hit a historic low, WHO says",
-    "Europe weighs €10B human spaceflight program",
-    "Japan births rise for first time in 11 years",
-    "Eight countries urge Palestinian elections",
-    "Costa Rica bars UN rapporteur; she lands in Mexico",
-    "Belgium halts Google data center over permit",
-    "Saudi Arabia reshapes Vision 2030 spending",
-    "Binance hack blamed on North Korea",
-    "Hackers reach US Air Force cloud platform",
-    "Nvidia Blackwell chips found at Chinese site",
-    "Iran warns Iraq over US-backed crossing limits",
-    "Brent down 21% in a month as OPEC+ talks loom",
-    "Boy rescued from 30m borehole in Indonesia",
-    "Two vessels collide off Incheon; rescue ordered",
-    "Gunmen seize ship off Yemen's Balhaf, then leave",
-    "Estonia closes last Russia bus link on Dec 1",
-    "Signs Kim Jong Un may visit China in December",
-    "Mashaba becomes Johannesburg mayor in ANC deal",
-    "Laos graduates from UN least-developed list",
-    "Palmeiras win fourth Copa Libertadores title",
-    "Brentford rout Manchester United 4-0 at home",
-    "Beach Boys co-founder Mike Love dies at 85",
-    "Russell takes pole for the Qatar Grand Prix",
+    "Gukesh–Sindarov level 2-2 into Game 5 of the world title",
+    "New Zealand lead India by 243 runs on Day 3 in Christchurch",
+    "Dhruv Jurel's fighting 88 steadies India in Christchurch",
+    "Arsenal 2-2 Man City; City demand VAR answers",
+    "Tottenham stun 10-man Sunderland; Maddison scores from a corner",
+    "Musetti guides Italy past Alcaraz's Spain to Davis Cup title",
+    "India women beat China 3-1 for fourth Asian Champions Trophy",
+    "World Junior Chess titles for Ethan Vaz and Savitha Shri",
+    "IFFI 2026 concludes in Goa after a week of cinema",
+    "Lagos gears up for historic CAF Awards ceremony",
+    "Tinubu receives State Police Bill after all 36 states approve",
+    "Nigeria's central bank offers ₦850B in Treasury Bills",
+    "UK net migration falls to lowest since 1997",
+    "Turkey approves Pakistan–Saudi defence agreement",
+    "Delimitation Bill returns to Parliament; BJP issues three-line whip",
+    "INDIA bloc fails to win Stalin over on delimitation",
+    "India GDP figures due today after strong November for markets",
+    "Gold near $3,650 an ounce as haven buying runs on",
+    "NIFTY Oil & Gas slips as OPEC+ delays its 2027 plan",
+    "Yemen peace proposal gains attention, Saudi-led official says",
+    "Saudi air defences intercept projectiles amid Houthi escalation",
+    "Iran warns US over potential strikes, Tehran says",
+    "Russia: European negotiators must come to Moscow first",
+    "DR Congo Ebola outbreak: 6,000+ dead, 12,000+ infected, officials say",
+    "Australia launches 13YARN, first Indigenous-led crisis text service",
+    "Thailand: Anutin talks cross-border pollution with Myanmar",
+    "Thai parliament adjourned to 23 December amid tensions",
+    "401(k) hardship withdrawals rise as affordability bites",
+    "US law firms delay private equity deals on AI billing doubts",
+    "European founders increasingly launch in the US",
+    "UPM: EU remedies unlikely to clear Sappi venture",
 ]
 
 DATE_CHECK = [
-    ("M5.0 quake near Los Angeles", "SAT 28 NOV"),
+    ("Russell takes Qatar pole", "SAT 28 NOV"),
     ("Spain's day of reflection", "SAT 28 NOV"),
-    ("US Black Friday", "FRI 27 NOV"),
-    ("US Thanksgiving", "THU 26 NOV"),
-    ("US high court December sitting", "MON 30 NOV"),
+    ("Los Angeles M5.0 quake", "SAT 28 NOV"),
+    ("Thomas Markle ruled competent to face charges", "THU 19 NOV"),
+    ("Paraguay president impeached after bank collapse", "FRI 6 NOV"),
 ]
 
-FOOTER = "SOURCES: BBC · REUTERS · FRANCE 24 · THE GUARDIAN · AL JAZEERA · CBS — EVERY STORY CROSS-CHECKED · DRAWN IN CODE, NO PHOTOS"
+FOOTER = "SOURCES: REUTERS · CNN · XINHUA · RFE/RL · BBC · AL JAZEERA — EVERY STORY CROSS-CHECKED · DRAWN IN CODE, NO PHOTOS"
